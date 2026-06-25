@@ -1,0 +1,8 @@
+../libraries/src/UART_mec.c:17:6:UART_receive	8	static
+../libraries/src/UART_mec.c:23:19:UART_Transmit	24	static
+../libraries/src/UART_mec.c:33:7:UART_BytesToFloat	24	static
+../libraries/src/UART_mec.c:40:10:UART_FloatToBytes	24	static
+../libraries/src/UART_mec.c:47:6:UART_Prepare	24	static
+../libraries/src/UART_mec.c:66:6:UART_Process	56	static
+../libraries/src/UART_mec.c:386:6:HAL_UARTEx_RxEventCallback	16	static
+../libraries/src/UART_mec.c:397:6:HAL_UART_TxCpltCallback	16	static

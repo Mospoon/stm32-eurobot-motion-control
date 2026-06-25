@@ -1,0 +1,6 @@
+../libraries/src/servo.c:12:7:servo_init	1
+../libraries/src/servo.c:17:6:servo_set_angle	4
+../libraries/src/servo.c:45:6:servo_move_smooth	1
+../libraries/src/servo.c:52:6:servo_update	5
+../libraries/src/servo.c:79:6:servo_set_speed	4
+../libraries/src/servo.c:89:7:servo_stop	4
