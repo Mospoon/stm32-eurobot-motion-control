@@ -258,7 +258,8 @@ Servo Motor      A4988 Driver
 ---
 
 # Results
-
+![Hardware Setup](images/mecanic-eurobot2.jpg)
+---
 The firmware successfully controls the robot mechanisms with reliable and precise motion.
 
 Achievements include:
